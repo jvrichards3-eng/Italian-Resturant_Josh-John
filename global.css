@@ -6,7 +6,40 @@
     --text-color:#4A4A4A;
     --extra-color:#FFFFFF;
 }
+/* body */
+body{
+    background-color: var(--background-color);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
 /* nav */
 .nav{
-    
+    background-color: var(--primary-color);
+    border-radius: 100px;
+    display: flex;
+}
+.logo{
+    width: 150px;
+}
+.nav-buttons{
+    display: flex;
+    gap: 75%;
+    align-items: center;
+    font-size: 37px;
+    color: var(--extra-color);
+}
+.cart-icon{
+    width: 50px;
+}
+/* header */
+header{
+    width: 100%;
+    height: auto;
+    background-image: url('./images/restraunt_page.png');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
 }
