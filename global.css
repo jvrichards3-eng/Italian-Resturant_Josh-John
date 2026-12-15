@@ -1,45 +1,97 @@
-:root{
-    --primary-color:#556B2F;
-    --secondary-color:#800020;
-    --background-color:#FFFDD0;
-    --tritiary-color:#895129;
-    --text-color:#4A4A4A;
-    --extra-color:#FFFFFF;
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+    --primary-color: #556B2F;
+    --secondary-color: #800020;
+    --background-color: #FFFDD0;
+    --tritiary-color: #895129;
+    --text-color: #4A4A4A;
+    --extra-color: #FFFFFF;
 }
+
 /* body */
-body{
+body {
     background-color: var(--background-color);
     font-family: 'Poppins', sans-serif;
     margin: 0;
     padding: 0;
 }
+
 /* nav */
-.nav{
+.nav {
     background-color: var(--primary-color);
     border-radius: 100px;
     display: flex;
+    margin: 100px;
+    filter: drop-shadow(30px 10px 4px rgba(0, 0, 0, 0.25));
+
 }
-.logo{
+
+.logo {
     width: 150px;
 }
-.nav-buttons{
+
+.nav-buttons {
     display: flex;
-    gap: 75%;
+    gap: 50%;
     align-items: center;
     font-size: 37px;
     color: var(--extra-color);
 }
-.cart-icon{
+
+.cart-icon {
     width: 50px;
 }
+
 /* header */
-header{
-    width: 100%;
-    height: auto;
-    background-image: url('./images/restraunt_page.png');
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 600px;
+.header-graphic {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.header-card {
+    background-color: var(--secondary-color);
+    margin: 250px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    padding: 30px;
+    display: flex;
+    gap: 30%;
+    border-radius: 20px;
+    filter: drop-shadow(30px 10px 4px rgba(0, 0, 0, 0.25));
+}
+.header-card-text{
+    background-color: rgba(0, 0, 0, 0.25);
+    min-width: 300px;
+    text-align: center;
+    color: var(--extra-color);
+    border-radius: 20px;
+    font-size: 20px;
+}
+/* main */
+.food-cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: var(--secondary-color);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    color: var(--extra-color);
+}
+.food {
+    width: 90%;
+    height: 50%;
+    object-fit: cover;
+    justify-content: center;
+}
+.food-text{
+    text-align: center;
+    font-size: 25px;
+}
+.food-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 0;
 }
