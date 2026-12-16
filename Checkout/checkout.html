@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Bella Vita</title>
+  <link rel="stylesheet" href="../global.css">
+</head>
+<body class="checkout-page">
+  <header class="checkout-header">
+    <a href="../index.html" aria-label="Return to Bella Vita home">
+      <img src="../images/Bella Vita Italian Restaurant Emblem.png" alt="Bella Vita Italian Restaurant">
+    </a>
+    <a class="back-link" href="../index.html">&larr; Back to menu</a>
+  </header>
+
+  <main class="checkout-layout">
+    <section class="checkout-details" aria-labelledby="checkout-title">
+      <p class="eyebrow">Bella Vita takeaway</p>
+      <h1 id="checkout-title">Almost ready</h1>
+
+      <p class="demo-notice">This is a demo. Please use example details only—nothing entered here is sent or saved.</p>
+
+      <form class="checkout-form">
+        <fieldset>
+          <legend>Your details</legend>
+          <label>Email
+            <input type="text" name="Email" placeholder="example@email.com" autocomplete="off">
+          </label>
+          <label>Phone
+            <input type="text" name="Phone" placeholder="555-555-5555" autocomplete="off">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Where to bring it</legend>
+          <div class="form-row">
+            <label>First name
+              <input type="text" name="FirstName" placeholder="First name" autocomplete="off">
+            </label>
+            <label>Last name
+              <input type="text" name="LastName" placeholder="Last name" autocomplete="off">
+            </label>
+          </div>
+          <label>Street address
+            <input type="text" name="Address" placeholder="Example address" autocomplete="off">
+          </label>
+          <div class="form-row">
+            <label>City
+              <input type="text" name="City" placeholder="Example city" autocomplete="off">
+            </label>
+            <label>ZIP
+              <input type="text" name="Zip" placeholder="00000" inputmode="numeric" autocomplete="off">
+            </label>
+          </div>
+        </fieldset>
+
+        <p class="payment-message">No payment needed for this demo.</p>
+
+        <button class="place-order" type="submit">Review demo order · $62</button>
+      </form>
+    </section>
+
+    <aside class="order-summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">What you're getting</h2>
+      <div class="order-item">
+        <img src="../images/Pizza.jpg" alt="Margherita Pizza">
+        <div>
+          <h3>Margherita Pizza</h3>
+          <p>1 × $38.00</p>
+        </div>
+      </div>
+      <div class="order-item">
+        <img src="../images/Espresso.jpg" alt="Espresso">
+        <div>
+          <h3>Espresso</h3>
+          <p>1 × $14.00</p>
+        </div>
+      </div>
+
+      <div class="summary-lines">
+        <div><span>Subtotal</span><strong>$52.00</strong></div>
+        <div><span>Delivery</span><strong>$5.00</strong></div>
+        <div><span>Tax</span><strong>$5.00</strong></div>
+        <div class="summary-total"><span>Total</span><strong>$62.00</strong></div>
+      </div>
+
+      <p class="delivery-note"><span>✓</span> Estimated delivery: 35–45 minutes</p>
+    </aside>
+  </main>
+
+  <script>
+    document.querySelector('.checkout-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const button = this.querySelector('.place-order');
+      button.textContent = 'Demo order complete — thank you';
+      button.disabled = true;
+    });
+  </script>
+</body>
+</html>
